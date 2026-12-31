@@ -1,319 +1,479 @@
 
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>To Raymas ❤️ | 2027</title>
+<meta name="theme-color" content="#10050d">
+<title>For Reemmo ❤️</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+:root {
+  --pink:#ff789f;
+  --light:#ffd3df;
+  --red:#9d244d;
+  --bg:#10050d;
 }
+
+* {box-sizing:border-box;margin:0;padding:0}
+
+html {scroll-behavior:smooth}
 
 body {
-  background: #090609;
-  color: #fff;
-  font-family: 'Cairo', sans-serif;
-  overflow-x: hidden;
+  background:var(--bg);
+  color:#fff0f5;
+  font-family:Cairo,sans-serif;
+  overflow-x:hidden;
 }
 
-html { scroll-behavior: smooth; }
-
-.heart {
-  position: fixed;
-  color: #a8274d;
-  opacity: .35;
-  pointer-events: none;
-  animation: float 9s linear infinite;
-  z-index: 0;
+body:before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  background:
+    radial-gradient(ellipse at 50% 10%,#4b102b 0%,transparent 55%),
+    radial-gradient(ellipse at 10% 80%,#271022,transparent 50%);
 }
 
-@keyframes float {
-  0% { transform: translateY(105vh) rotate(0); opacity: 0; }
-  20% { opacity: .5; }
-  100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+button {font-family:inherit}
+
+.particles {
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  z-index:0;
+}
+
+.particle {
+  position:absolute;
+  bottom:-30px;
+  color:#ff7fa5;
+  opacity:0;
+  animation:rise linear infinite;
+}
+
+@keyframes rise {
+  10% {opacity:.55}
+  90% {opacity:.3}
+  100% {transform:translateY(-110vh) rotate(360deg);opacity:0}
 }
 
 .hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 30px 20px;
-  background:
-    radial-gradient(ellipse at center, #48101e 0%, #180911 45%, #090609 80%);
-  position: relative;
+  min-height:100svh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:35px 20px;
+  position:relative;
+  z-index:1;
 }
 
-.small {
-  color: #d99aaa;
-  letter-spacing: 4px;
-  font-size: 12px;
-  direction: ltr;
+.hero-content {max-width:700px}
+
+.eyebrow {
+  color:#f2a2ba;
+  letter-spacing:4px;
+  font-size:11px;
+  direction:ltr;
 }
 
-h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 10vw, 95px);
-  color: #f4c3ce;
-  text-shadow: 0 0 35px #a8274d;
-  direction: ltr;
-  margin: 20px 0;
+.heart-icon {
+  font-size:55px;
+  display:block;
+  margin:25px 0;
+  animation:beat 1.5s infinite;
+  filter:drop-shadow(0 0 18px #ff477d);
+}
+
+@keyframes beat {
+  50% {transform:scale(1.18)}
+}
+
+.hero h1 {
+  font-family:"Playfair Display",serif;
+  font-size:clamp(55px,12vw,100px);
+  color:#ffc0d3;
+  text-shadow:0 0 30px #c52f67;
+  direction:ltr;
+}
+
+.hero h2 {
+  font-size:23px;
+  color:#fff;
+  margin:12px 0;
 }
 
 .hero p {
-  color: #e6cbd2;
-  font-size: 17px;
-  line-height: 2;
+  color:#dcbac8;
+  line-height:2.3;
+  margin:20px auto;
 }
 
-button {
-  background: linear-gradient(135deg, #a8274d, #68162e);
-  border: 1px solid #d98a9f;
-  color: white;
-  padding: 15px 35px;
-  border-radius: 40px;
-  font-family: inherit;
-  font-size: 16px;
-  cursor: pointer;
-  margin-top: 30px;
-  box-shadow: 0 0 25px #8b2444;
-  transition: .3s;
+.btn {
+  background:linear-gradient(135deg,#e74e80,#922044);
+  border:1px solid #ff9ab9;
+  border-radius:40px;
+  padding:14px 29px;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  box-shadow:0 0 25px #a42c5555;
+  transition:.3s;
 }
 
-button:hover {
-  transform: scale(1.06);
-  box-shadow: 0 0 40px #d94a75;
-}
+.btn:hover {transform:translateY(-3px);box-shadow:0 0 35px #ec5485}
 
 section {
-  padding: 85px 20px;
-  position: relative;
-  z-index: 1;
+  position:relative;
+  z-index:1;
+  padding:75px 18px;
 }
 
-.container {
-  max-width: 800px;
-  margin: auto;
+.container {max-width:780px;margin:auto}
+
+.section-title {
+  text-align:center;
+  font-size:29px;
+  color:#ffadc5;
+  margin-bottom:30px;
 }
 
-.heading {
-  color: #e9a9bb;
-  text-align: center;
-  font-size: 30px;
-  margin-bottom: 35px;
+.section-sub {
+  text-align:center;
+  color:#c69cab;
+  margin-top:-20px;
+  margin-bottom:30px;
 }
 
-.card {
-  background: rgba(40, 15, 28, .75);
-  border: 1px solid rgba(205, 105, 139, .25);
-  border-radius: 20px;
-  padding: 30px;
-  line-height: 2.5;
-  color: #f2dce3;
-  font-size: 16px;
-  box-shadow: 0 10px 50px #0005;
-  margin-bottom: 25px;
+.glass {
+  background:linear-gradient(145deg,#ffffff0d,#ffffff04);
+  border:1px solid #ff8eaf35;
+  border-radius:25px;
+  padding:30px;
+  box-shadow:0 15px 50px #0005;
+  backdrop-filter:blur(12px);
+  margin-bottom:20px;
 }
 
-.card h3 {
-  color: #eea9bc;
-  margin-bottom: 15px;
+.letter {
+  font-size:16px;
+  line-height:2.5;
+  color:#f5dce5;
 }
 
-.center { text-align: center; }
+.letter strong {color:#ff9cba}
 
-.highlight {
-  color: #f4a7bc;
-  font-weight: bold;
+.divider {
+  width:75px;
+  height:2px;
+  background:linear-gradient(90deg,transparent,#ff8bad,transparent);
+  margin:25px auto;
 }
 
-.hidden-message {
-  display: none;
-  margin-top: 25px;
-  color: #f5c5d2;
-  line-height: 2.4;
-  animation: appear 1s ease;
+.love-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
 }
 
-@keyframes appear {
-  from { opacity: 0; transform: translateY(15px); }
-  to { opacity: 1; transform: translateY(0); }
+.love-item {
+  text-align:center;
+  padding:22px 10px;
+  border:1px solid #ff8eaf25;
+  border-radius:20px;
+  background:#ffffff08;
 }
+
+.love-item span {
+  font-size:30px;
+  display:block;
+  margin-bottom:10px;
+}
+
+.love-item p {color:#e6c0ce;font-size:13px}
+
+.surprise {
+  text-align:center;
+  padding:35px 20px;
+}
+
+.secret {
+  display:none;
+  margin-top:25px;
+  line-height:2.5;
+  color:#ffc0d3;
+  animation:show .7s ease;
+}
+
+@keyframes show {
+  from {opacity:0;transform:translateY(20px)}
+  to {opacity:1;transform:translateY(0)}
+}
+
+.promise {
+  text-align:center;
+  font-size:17px;
+  line-height:2.7;
+  color:#f3d3df;
+}
+
+.final {
+  min-height:75vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.final h2 {
+  font-size:clamp(35px,8vw,60px);
+  color:#ffabc4;
+  margin:20px 0;
+}
+
+.final p {line-height:2.5;color:#e9c6d2}
 
 footer {
-  text-align: center;
-  padding: 55px 20px;
-  background: #10070d;
-  color: #c99aa9;
-  line-height: 2.5;
+  position:relative;
+  z-index:1;
+  padding:35px 15px;
+  text-align:center;
+  color:#b78b9c;
+  background:#090309;
+  line-height:2.5;
 }
 
-.signature {
-  font-family: 'Playfair Display', serif;
-  color: #f0a7bb;
-  font-size: 25px;
-  direction: ltr;
+footer .signature {
+  color:#ff9bb9;
+  font-family:"Playfair Display",serif;
+  direction:ltr;
+  font-size:22px;
 }
 
+@media(max-width:520px) {
+  .glass {padding:22px}
+  .love-grid {gap:9px}
+  .section-title {font-size:25px}
+  .letter {font-size:15px}
+}
 </style>
 </head>
 
 <body>
 
-<div id="hearts"></div>
+<div class="particles" id="particles"></div>
 
 <header class="hero">
-  <div class="small">A SPECIAL NEW YEAR SURPRISE</div>
-
-  <h1>Raymas ❤️</h1>
-
-  <p>
-    سنة جديدة بتبدأ...<br>
-    وفي كلام كتير نفسي أقولهولك.
-  </p>
-
-  <button onclick="document.getElementById('letter').scrollIntoView()">
-    افتحي رسالتك ❤️
-  </button>
+  <div class="hero-content">
+    <div class="eyebrow">A LITTLE WORLD MADE FOR YOU</div>
+    <span class="heart-icon">❤️</span>
+    <h1>Reemmo</h1>
+    <h2>يا أحلى رايماس في الدنيا 🥹</h2>
+    <p>
+      عندي كلام كتير أوي عايز أقولهولك...<br>
+      وعشان الكلام ده كله ليكي، عملتلك المكان ده.
+    </p>
+    <button class="btn" onclick="goToLetter()">
+      افتحي يا ريممووو ❤️
+    </button>
+  </div>
 </header>
 
 <section id="letter">
   <div class="container">
+    <h2 class="section-title">رسالة مخصوص ليكي 💌</h2>
+    <p class="section-sub">From Adam to his favorite person</p>
 
-    <h2 class="heading">إلى رايماس...</h2>
-
-    <div class="card">
-      مش عارف أبدأ كلامي منين، بس المرة دي أنا عايز أقولك
-      كلام كتير يمكن مش بعرف أقوله في العادي.
-
-      <br><br>
-
-      رايماس، كل سنة وإنتِ طيبة، وكل سنة وإنتِ بخير،
-      ويا رب السنة الجديدة تكون مليانة ليكي فرحة وراحة بال
-      ونجاح وحاجات حلوة كتير.
+    <div class="glass letter">
+      يا ريممووووو ❤️
 
       <br><br>
 
-      عايزك تعرفي إن وجودك فارق معايا، وإنك بقيتي شخص
-      ليه مكانة مميزة عندي. مش لازم كل يوم يكون مثالي،
-      ومش لازم كل حاجة تمشي زي ما إحنا عايزين،
-      المهم نفضل فاهمين بعض ونسمع بعض.
+      أول حاجة عايز أقولها ليكي هي كل سنة وإنتِ طيبة يا
+      أحلى وأجمل رايماس، ويا رب السنة الجديدة تكون
+      بداية لكل حاجة حلوة نفسك فيها.
 
       <br><br>
 
-      أنا مبسوط إنك موجودة في حياتي، ومبسوط بكل لحظة
-      حلوة بينا، حتى التفاصيل الصغيرة اللي ممكن تعدي
-      من غير ما ناخد بالنا منها.
+      بصي بقى يا ستي، أنا مش عارف أكتب إيه ولا أبدأ منين،
+      بس أنا عايزك تعرفي إنك بقيتي حد مميز أوي عندي،
+      وإن وجودك في حياتي من الحاجات اللي بتخليني مبسوط.
 
       <br><br>
 
-      <span class="highlight">
-      نفسي السنة دي أشوفك مبسوطة وناجحة وتحققي كل
-      حاجة نفسك فيها.
-      </span>
+      بحبك يا ريممو، بحب كلامك وضحكتك وهزارك،
+      وبحب لما تحكيلي عن يومك وعن كل حاجة بتحصل معاكي،
+      حتى لو الموضوع صغير أو ملوش أي لازمة 😂❤️
+
+      <br><br>
+
+      ساعات ممكن أبقى مش عارف أعبّر عن اللي جوايا،
+      بس ده مش معناه إنك مش فارقة معايا،
+      بالعكس إنتِ غالية عندي أكتر ما الكلام يوصف.
+
+      <br><br>
+
+      ونفسي السنة دي تكون مليانة ضحك وهزار وذكريات
+      حلوة، ونفضل نعرف نتكلم مع بعض ونفهم بعض،
+      وحتى لو زعلنا نتصالح ونعدّي أي خلاف.
+
+      <br><br>
+
+      <strong>يا رب أفضل أشوفك مبسوطة يا عيون آدم،
+      ومتغيبيش عن ضحكتك الحلوة أبدًا. ❤️</strong>
+
+      <div class="divider"></div>
+
+      وبالمناسبة... إنتِ عارفة إنك كيوت أوي؟
+      لا بجد كفاية دلع بقى يا ريممووو 😂💕
     </div>
-
-    <h2 class="heading">حاجات نفسي أقولها ❤️</h2>
-
-    <div class="card">
-      <h3>أول حاجة...</h3>
-      متنسيش أبدًا إنك تستاهلي كل حاجة حلوة،
-      وتستاهلي حد يسمعك ويفهمك ويقدّر وجودك.
-    </div>
-
-    <div class="card">
-      <h3>تاني حاجة...</h3>
-      لو في يوم حصل بينا اختلاف، أتمنى إننا نتكلم
-      ونفهم بعض بدل ما نسكت ونبعد.
-      أنا مش عايز الكمال، أنا عايز الصراحة والتفاهم.
-    </div>
-
-    <div class="card">
-      <h3>تالت حاجة...</h3>
-      أتمنى أشوف ضحكتك في أيام كتير من السنة دي،
-      وأكون سبب في لحظات حلوة تفضلي فاكرها.
-    </div>
-
-    <h2 class="heading">رسالة مخفية ليكي 🎁</h2>
-
-    <div class="center">
-      <button onclick="showMessage()">
-        اضغطي هنا يا رايماس
-      </button>
-
-      <div class="card hidden-message" id="secret">
-        <h3>عارفة إيه؟ ❤️</h3>
-        وسط كل الكلام اللي ممكن يتقال،
-        في حاجة واحدة عايزك تعرفيها:
-
-        <br><br>
-
-        أنا بقدّر وجودك جدًا، وبحب تفاصيلك،
-        وبتمنا إن الأيام الجاية تكون أحلى لينا،
-        وإننا نفضل نضيف لحياة بعض حاجات جميلة.
-
-        <br><br>
-
-        دي مش مجرد رسالة سنة جديدة،
-        دي رسالة من آدم لشخص غالي عليه.
-      </div>
-    </div>
-
   </div>
 </section>
 
 <section>
-  <div class="container center">
-    <h2 class="heading">Welcome 2027 ✨</h2>
+  <div class="container">
+    <h2 class="section-title">حاجات نفسي تحصل في 2027 ✨</h2>
 
-    <div class="card">
-      يا رب تكون سنة مختلفة وأحلى،
-      سنة نحقق فيها أحلامنا،
-      ونضحك فيها أكتر،
-      ونفتكر فيها إن أجمل الحاجات ساعات بتكون
-      في أبسط التفاصيل.
-
-      <br><br>
-
-      <span class="highlight">
-        Happy New Year, Raymas ❤️
-      </span>
+    <div class="love-grid">
+      <div class="love-item">
+        <span>🥹</span>
+        <p>ضحكة حلوة كل يوم</p>
+      </div>
+      <div class="love-item">
+        <span>💗</span>
+        <p>ذكريات أجمل سوا</p>
+      </div>
+      <div class="love-item">
+        <span>🌷</span>
+        <p>تحققي كل أحلامك</p>
+      </div>
+      <div class="love-item">
+        <span>🫶</span>
+        <p>تفاهم واهتمام دايمًا</p>
+      </div>
     </div>
   </div>
 </section>
 
+<section>
+  <div class="container">
+    <h2 class="section-title">كلمتين من قلبي ❤️</h2>
+
+    <div class="glass promise">
+      يا رايماس، أتمنى تعرفي إنك تستاهلي
+      كل حاجة جميلة في الدنيا.
+
+      <br>
+
+      متقلليش من نفسك أبدًا،
+      وخليكي دايمًا فخورة بنفسك وبكل خطوة بتعمليها.
+
+      <br>
+
+      وأنا أتمنى أكون من الناس اللي
+      بتشجعك وتفرح بنجاحك.
+
+      <br><br>
+
+      <strong style="color:#ff9fbc">
+        كل سنة وإنتِ أحلى حكاية في بداية سنة جديدة.
+      </strong>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">فيه حاجة مستخبية ليكي 🤭</h2>
+
+    <div class="glass surprise">
+      <p style="color:#eac4d2">
+        يا ترى ريممو هتعرف تفتح المفاجأة؟
+      </p>
+
+      <button class="btn" onclick="reveal()">
+        دوسي هنا يا دلوعتي 🎁
+      </button>
+
+      <div class="secret" id="secret">
+        <h2>بحبك أوي يا ريممووو ❤️</h2>
+
+        يا أحلى بنوتة، يا صاحبة أحلى ضحكة،
+        ويا رب أفضل أشوفك مبسوطة.
+
+        <br><br>
+
+        وخدي بالك من نفسك يا قلبي،
+        ومتبطليش دلع 😂💗
+
+        <br><br>
+
+        دي رسالة صغيرة بس من آدم،
+        لشخص غالي عليه أوي.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="container">
+    <div class="eyebrow">MY NEW YEAR WISH</div>
+    <span class="heart-icon">💗</span>
+    <h2>Happy New Year</h2>
+    <h2 style="font-size:42px">Reemmo</h2>
+
+    <p>
+      كل سنة وإنتِ طيبة يا رايماس.<br>
+      وكل سنة وإنتِ بخير وسعادة.<br>
+      ويا رب اللي جاي يكون أحلى بكتير.
+    </p>
+
+    <div class="divider"></div>
+
+    <p style="color:#ffacc5">
+      بحبك يا ريممووو ❤️
+    </p>
+  </div>
+</section>
+
 <footer>
-  <div class="signature">Made with love ❤️</div>
-
-  <p>For Raymas, from Adam Ahmed</p>
-
-  <p>2027 — A New Chapter</p>
+  <div class="signature">Made with love by Adam</div>
+  <p>To Raymas, With all my heart ❤️</p>
+  <p>2027 • A New Chapter</p>
 </footer>
 
 <script>
-function showMessage() {
-  const message = document.getElementById('secret');
-  message.style.display = 'block';
-  message.scrollIntoView({ behavior: 'smooth', block: 'center' });
+function goToLetter() {
+  document.getElementById('letter').scrollIntoView({
+    behavior:'smooth'
+  });
 }
 
-for (let i = 0; i < 22; i++) {
-  const heart = document.createElement('div');
-  heart.className = 'heart';
-  heart.innerHTML = '♥';
-  heart.style.left = Math.random() * 100 + 'vw';
-  heart.style.animationDelay = Math.random() * 9 + 's';
-  heart.style.fontSize = (12 + Math.random() * 20) + 'px';
-  document.getElementById('hearts').appendChild(heart);
+function reveal() {
+  const secret = document.getElementById('secret');
+  secret.style.display = 'block';
+  secret.scrollIntoView({
+    behavior:'smooth',
+    block:'center'
+  });
+}
+
+const particles = document.getElementById('particles');
+
+for(let i=0;i<28;i++) {
+  const el=document.createElement('span');
+  el.className='particle';
+  el.innerHTML=['♥','♡','✦','❤'][i%4];
+  el.style.left=Math.random()*100+'%';
+  el.style.animationDuration=(8+Math.random()*12)+'s';
+  el.style.animationDelay=(Math.random()*12)+'s';
+  el.style.fontSize=(12+Math.random()*15)+'px';
+  particles.appendChild(el);
 }
 </script>
 
